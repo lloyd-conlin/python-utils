@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "python-utils-lloydc"
+version = "1.0.0"
+authors = [
+  { name="Lloydc", email="lloydc.pypi@gmail.com" },
+]
+description = "A collection of small Python utilities that I like to keep handy"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "pyyaml"
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/lloyd-conlin/python-utils"
+Issues = "https://github.com/lloyd-conlin/python-utils/issues"
